@@ -4,6 +4,9 @@ import { api } from './api.js';
 import * as ws from './ws.js';
 import { go, parseHash } from './nav.js';
 import { setRender } from './nav.js';
+import { initTheme } from './theme.js';
+
+initTheme($('#themeBtn'));
 
 const routes = [
   [/^\/?$/, () => import('./pages/home.js')],
