@@ -7,6 +7,8 @@
   <meta name="description" content="Buy, sell and discover used educational books for school, college and competitive exams.">
   <meta name="theme-color" content="#0d1120">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!-- Apply a saved theme before first paint to avoid a flash -->
+  <script>try{var t=localStorage.getItem('bf.theme');if(t==='light'||t==='dark')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/scene.css">
@@ -18,6 +20,7 @@
       <a class="brand" href="#/"><span class="logo" aria-hidden="true"></span>BookForward</a>
       <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">☰</button>
       <nav class="nav-links" id="navLinks" aria-label="Main"></nav>
+      <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch theme"></button>
     </div>
   </header>
   <main class="container" id="app" tabindex="-1" aria-live="polite"></main>
