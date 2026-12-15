@@ -9,8 +9,10 @@
 .badge-dot { position: absolute; top: 2px; right: 2px; min-width: 18px; height: 18px; border-radius: 9px; background: var(--danger); color: #fff; font-size: .7rem; display: grid; place-items: center; padding: 0 4px; }
 .ws-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--muted); display: inline-block; margin-right: .35rem; } .ws-dot.online { background: var(--ok); box-shadow: 0 0 0 3px rgba(70,209,179,.2); } .ws-dot.connecting { background: var(--warn); }
 .menu-btn { display: none; margin-left: auto; background: var(--surface); border: 1px solid var(--line); color: var(--text); width: 44px; height: 44px; border-radius: 12px; font-size: 1.3rem; cursor: pointer; }
+.theme-btn { flex: 0 0 auto; background: var(--surface); border: 1px solid var(--line); color: var(--accent); width: 44px; height: 44px; border-radius: 12px; font-size: 1.15rem; line-height: 1; cursor: pointer; transition: transform .15s, box-shadow .2s; } .theme-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 22px -14px rgba(0,0,0,.6); }
 @media (max-width: 860px) {
-  .menu-btn { display: block; }
+  .menu-btn { display: block; margin-left: 0; order: 2; }
+  .theme-btn { margin-left: auto; }
   .nav-links { position: fixed; inset: var(--nav-h) 0 auto 0; flex-direction: column; align-items: stretch; background: var(--bg-2); padding: 1rem; border-bottom: 1px solid var(--line); transform: translateY(-120%); transition: transform .3s ease; margin: 0; max-height: calc(100vh - var(--nav-h)); overflow: auto; }
   .nav-links.open { transform: none; } .nav-links a, .nav-links button.link { padding: .85rem 1rem; text-align: left; }
 }
